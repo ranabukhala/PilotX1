@@ -1,0 +1,212 @@
+﻿Diagnose log at 2026-02-08T18:13:12Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.0.886+ea93cb5158
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26100)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\ran.abu-khala
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=RANABU6-LPT
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\ran.abu-khala\OneDrive - tufin software ltd
+ChocolateyLastPathUpdate=133376161936093741
+PyCharm=C:\Program Files\JetBrains\PyCharm 2025.3.1.1\bin
+BUNDLED_DEBUGPY_PATH=c:\Users\ran.abu-khala\.cursor\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\libs\debugpy
+TMP=C:\Users\RAN~1.ABU\AppData\Local\Temp
+HOME=C:\Users\ran.abu-khala
+PROCESSOR_REVISION=8c01
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+VSCODE_INJECTION=1
+GIT_ASKPASS=c:\Users\ran.abu-khala\AppData\Local\Programs\cursor\resources\app\extensions\git\dist\askpass.sh
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\RAN~1.ABU\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\ran.abu-khala\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+VIRTUAL_ENV_PROMPT=.venv
+IntelliJ IDEA=C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.1.1\bin
+CURSOR_TRACE_ID=3d7c551a642f4b97b0b17d02d3a0f7d4
+ProgramW6432=C:\Program Files
+JAVA_HOME=C:\Program Files\Amazon Corretto\jdk17.0.13_11
+USERDOMAIN=TUFIN
+ProgramFiles(x86)=C:\Program Files (x86)
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\ran.abu-khala\bin;C:\Users\ran.abu-khala\PycharmProjects\x1\.venv\Scripts;C:\Program Files\Amazon Corretto\jdk17.0.13_11\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39\Scripts;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\ProgramData\chocolatey\bin;C:\Program Files\gauge\bin;C:\Program Files\Java\jdk-14.0.1\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\PuTTY\;C:\Program Files\GitHub CLI\;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Graphviz\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python312\;C:\Users\ran.abu-khala\.local\bin;C:\Users\ran.abu-khala\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm 2025.3.1.1\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39\Scripts;C:\Program Files\Amazon Corretto\jdk17.0.13_11\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.1.1\bin;C:\Users\ran.abu-khala\AppData\Local\GitHubDesktop\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Ollama;C:\Users\ran.abu-khala\AppData\Local\Programs\Ollama;C:\Users\ran.abu-khala\AppData\Local\Python\bin;c:\Users\ran.abu-khala\.cursor\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+USERDNSDOMAIN=tufin.com
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=6
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+TMPDIR=C:\Users\RAN~1.ABU\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+TERM_PROGRAM_VERSION=2.4.28
+VSCODE_GIT_ASKPASS_MAIN=c:\Users\ran.abu-khala\AppData\Local\Programs\cursor\resources\app\extensions\git\dist\askpass-main.js
+PSModulePath=C:\Users\ran.abu-khala\OneDrive - tufin software ltd\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+PUBLIC=C:\Users\Public
+NUMBER_OF_PROCESSORS=8
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+VSCODE_GIT_IPC_AUTH_TOKEN=64724edaa303045a29d1918cc66e3c64a596fa5b2eecb49b8c96811ee2f8f5a1
+__PSLockDownPolicy=0
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\ran.abu-khala\.cursor\extensions\ms-python.debugpy-2025.18.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-64662023d5fb5b16.txt
+VIRTUAL_ENV=C:\Users\ran.abu-khala\PycharmProjects\x1\.venv
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_29948_HUGYLSXLPDOZOHUN
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramFiles=C:\Program Files (x86)
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-ea77fbefd6-sock
+ChocolateyInstall=C:\ProgramData\chocolatey
+VSCODE_GIT_ASKPASS_NODE=C:\Users\ran.abu-khala\AppData\Local\Programs\cursor\Cursor.exe
+SystemRoot=C:\WINDOWS
+SESSIONNAME=Console
+_OLD_VIRTUAL_PATH=C:\Program Files\Amazon Corretto\jdk17.0.13_11\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39\Scripts;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\ProgramData\chocolatey\bin;C:\Program Files\gauge\bin;C:\Program Files\Java\jdk-14.0.1\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\PuTTY\;C:\Program Files\GitHub CLI\;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Graphviz\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python312\;C:\Users\ran.abu-khala\.local\bin;C:\Users\ran.abu-khala\AppData\Local\Microsoft\WindowsApps;C:\Program Files\JetBrains\PyCharm 2025.3.1.1\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39;C:\Users\ran.abu-khala\AppData\Local\Programs\Python\Python39\Scripts;C:\Program Files\Amazon Corretto\jdk17.0.13_11\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2025.3.1.1\bin;C:\Users\ran.abu-khala\AppData\Local\GitHubDesktop\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\ran.abu-khala\AppData\Local\Programs\Ollama;C:\Users\ran.abu-khala\AppData\Local\Programs\Ollama;C:\Users\ran.abu-khala\AppData\Local\Python\bin;c:\Users\ran.abu-khala\.cursor\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\RANABU6-LPT
+EFC_13276_1592913036=1
+COLORTERM=truecolor
+USERDOMAIN_ROAMINGPROFILE=TUFIN
+APPDATA=C:\Users\ran.abu-khala\AppData\Roaming
+HOMEDRIVE=C:
+OneDriveCommercial=C:\Users\ran.abu-khala\OneDrive - tufin software ltd
+STTASKFOLDERPATH=Ivanti\PatchSDK\Deployments
+USERNAME=ran.abu-khala
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+USERPROFILE=C:\Users\ran.abu-khala
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\ran.abu-khala\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\ran.abu-khala\AppData\Local\Temp\224b4d46a68c9ee38a04e2a2'... OK
+Reading from temporary file 'C:\Users\ran.abu-khala\AppData\Local\Temp\224b4d46a68c9ee38a04e2a2'... OK
+Deleting temporary file 'C:\Users\ran.abu-khala\AppData\Local\Temp\224b4d46a68c9ee38a04e2a2'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\ran.abu-khala
+UserDataDirectoryPath: C:\Users\ran.abu-khala\.gcm
+GetCurrentDirectory(): C:\Users\ran.abu-khala\PycharmProjects\x1
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com... OK
+Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:61227/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.39.1.windows.1'
+Locating current repository... OK
+Git repository at 'C:/Users/ran.abu-khala/PycharmProjects/x1/.git'
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=openssl
+file:C:/Program Files/Git/etc/gitconfig	http.sslcainfo=C:/Program Files/Git/mingw64/ssl/certs/ca-bundle.crt
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/ran.abu-khala/.gitconfig	user.name=ran-abu-khala_tufin
+file:C:/Users/ran.abu-khala/.gitconfig	user.email=ran.abu-khala@tufin.com
+file:C:/Users/ran.abu-khala/.gitconfig	credential.https://github.com.helper=
+file:C:/Users/ran.abu-khala/.gitconfig	credential.https://github.com.helper=!'C:\Program Files\GitHub CLI\gh.exe' auth git-credential
+file:C:/Users/ran.abu-khala/.gitconfig	credential.https://gist.github.com.helper=
+file:C:/Users/ran.abu-khala/.gitconfig	credential.https://gist.github.com.helper=!'C:\Program Files\GitHub CLI\gh.exe' auth git-credential
+file:C:/Users/ran.abu-khala/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/ran.abu-khala/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/ran.abu-khala/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/ran.abu-khala/.gitconfig	filter.lfs.required=true
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	submodule.active=.
+file:.git/config	remote.origin.url=https://github.com/ranabukhala/PilotX1.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+file:.git/config	branch.main.remote=origin
+file:.git/config	branch.main.merge=refs/heads/main
+file:.git/config	branch.dev01.vscode-merge-base=origin/main
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker not supported.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\ran.abu-khala\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\ran.abu-khala\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+
