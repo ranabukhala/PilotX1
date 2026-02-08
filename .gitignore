@@ -6,6 +6,13 @@
 # Exported schema dumps (optional; keep db/export/ folder)
 db/export/*.sql
 
+# Next.js
+.next/
+out/
+
+# Dependencies
+node_modules/
+
 # Python
 .venv/
 __pycache__/
